@@ -72,3 +72,11 @@ src/
     └── java/com/bootcamp/onlineschool/
         └── OnlineSchoolApplicationTests.java
 ```
+
+## Git and GitHub Foundations Lab
+
+This section was added as part of Lab 0 to practice the core Git and GitHub workflow:
+- Forking and cloning a repository
+- Creating a feature branch (`lab/git-foundations`)
+- Updating `.gitignore` and `README.md`
+- Staging, committing, pushing, and merging via a Pull Request
